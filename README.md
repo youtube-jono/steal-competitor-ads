@@ -2,6 +2,8 @@
 
 Pull every ad your competitors run on Google, Facebook, Instagram, TikTok and LinkedIn, plus the page behind each one. Find the ones that are actually winning. Learn your business, write ads that beat theirs, and put them in Google Ads as a paused campaign.
 
+Want the walkthrough, more free blueprints and the prompts from my other videos? Join the [free Automatable community](https://jonocatliff.com/skool-free/github/steal-competitor-ads).
+
 ## Setup
 
 1. Install Claude Code, clone this repo and open the folder in it.
@@ -29,3 +31,10 @@ Each one runs a command in `.claude/commands/`: `/pull-ads`, `/rank-ads`, `/lear
 - The Google Ads campaign is created paused. Nothing spends until you turn it on.
 - Facebook is never opened from your computer. Meta ads come through Apify.
 - A full run costs about $1 in Apify and a few cents in DataForSEO.
+
+## What's in the paid version
+
+The free blueprints help you build it. The paid community helps you optimize it: the full 18-part landing page, Local Services Ads, the daily search-terms pass, and 5 live calls a week with me.
+
+Free community and every free blueprint: https://jonocatliff.com/skool-free/github/steal-competitor-ads
+Paid community, get started on a free 7-day trial: https://jonocatliff.com/skool/github/steal-competitor-ads
